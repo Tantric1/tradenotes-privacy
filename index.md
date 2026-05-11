@@ -86,7 +86,7 @@ TradeNotes is not directed toward children under 13 years of age and does not kn
 
 - Your Rights
 
-Because your data is stored locally on your device:
+Your data is stored locally on your device:
 
 You can delete app data at any time by uninstalling the app or clearing app storage.
 You control exports, backups, and file sharing.
